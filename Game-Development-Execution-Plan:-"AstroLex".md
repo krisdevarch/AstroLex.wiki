@@ -1,5 +1,3 @@
-# Game Development Execution Plan: "AstroLex"
-
 ## 1. Project Overview & Requirements
 * **Genre:** 2.5D Action-Puzzle / Spatial Spelling
 * **Target Platforms:** Mobile (iOS/Android) initially; Console port (dual-stick controls) post-launch.
