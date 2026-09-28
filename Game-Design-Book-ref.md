@@ -1,5 +1,6 @@
 
-[Uploading 3-the-art-of-game-design-a-book-of-lenses_3.pdf…]()
+[3-the-art-of-game-design-a-book-of-lenses_3.pdf](https://github.com/user-attachments/files/32753661/3-the-art-of-game-design-a-book-of-lenses_3.pdf)
+
 THE Art of Game Design
 
 This page intentionally left blank
@@ -7782,5 +7783,4 @@ setback is very minor — the distance is usually only a minute’s walk.
 ● A ll the items you are carrying disappear (resource depletion). This is also minor —
 the items are inexpensive, and can be earned again in about 10 minutes of play.
 ● Y our character hangs his or her head sadly (shame).
-● F or about 30 seconds, your character walks at a painfully slow pace and is una-
-ble to leave the playground zone or engage in any meaningful gam
+● F or about 30 seconds, your character walks at a painfully slow pace and is una
